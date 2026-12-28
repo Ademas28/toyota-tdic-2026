@@ -1,0 +1,14 @@
+/.work-tdic/
+/*.zip
+/Sample TDIC Idea Innovation - *.pdf
+/Technical Meeting Idea Innovation.pdf
+/Template Deck Innovation Idea.pptx
+/Unggah-Privat.ps1
+/Publikasi-TDIC/
+~$*
+*.tmp
+__pycache__/
+*.pyc
+.env
+.env.*
+.venv/
